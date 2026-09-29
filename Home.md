@@ -8,7 +8,7 @@
 - [События Февраля](03-Предстоящие-события-События-Февраля)
 
 ##
-![Логотип проекта](https://www.mk.ru/upload/entities/2024/01/12/09/photoreportsImages/detailPicture/94/87/3f/6c/03955bdd9da7cb248234d5dc983401cd.jpg)
+![Логотип проекта](https://raw.githubusercontent.com/wiki/6MeLex9/Docs/images/logo.jpg)
 
 ## О проекте
 
