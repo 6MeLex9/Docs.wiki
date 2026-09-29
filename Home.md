@@ -8,7 +8,7 @@
 - [События Февраля](03-Предстоящие-события-События-Февраля)
 
 ##
-![Логотип проекта](https://raw.githubusercontent.com/wiki/6MeLex9/Docs/images/logo.jpg)
+![Логотип проекта](https://github.com/6MeLex9/Docs/blob/main/cute-cat-digital-art_23-2151232308.jpg)
 
 ## О проекте
 
