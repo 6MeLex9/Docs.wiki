@@ -7,6 +7,9 @@
 - [События Января](02-Предстоящие-события-События-Января)
 - [События Февраля](03-Предстоящие-события-События-Февраля)
 
+##
+![Логотип проекта](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/240px-Octicons-mark-github.svg.png)
+
 ## О проекте
 
 Этот проект посвящён Azure DevOps и DevOps-практикам. Здесь собрана вся документация команды.
