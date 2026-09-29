@@ -8,7 +8,7 @@
 - [События Февраля](03-Предстоящие-события-События-Февраля)
 
 ##
-![Логотип проекта](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/240px-Octicons-mark-github.svg.png)
+![Логотип проекта](https://www.mk.ru/upload/entities/2024/01/12/09/photoreportsImages/detailPicture/94/87/3f/6c/03955bdd9da7cb248234d5dc983401cd.jpg)
 
 ## О проекте
 
